@@ -1,2 +1,4 @@
 --Context
-After many years of relaible service, when Xfinity Internet Service started having sporadic outages in fall of 2023; I first considered switching to an competing cable Internet service provider before choosing to subscribe to both. In the 3 years since, I have experienced no Internet outage.  
+After many years of relaible service, when Xfinity Internet Service started having sporadic outages in fall of 2023; I first considered switching to an competing cable Internet service provider Astound before choosing to subscribe to both for greater reliability since many affordable multi-wan routers were available. In the 3 years since, I have experienced NO Internet outage. While I was forunate to reside in Naperville, IL which happens to have 2 cable internet providers, I describe experience and considerations for an inexpensive multi-wan home internet since many more homes now have access to more than one Internet Service Provider(ISP) with introduction of Starlink, 5G Wireless and wider availability of commercial fiber internet.
+
+--Multi-wan Router, Tplink ER605 (approx $60)
