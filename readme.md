@@ -1,0 +1,2 @@
+--Context
+After many years of relaible service, when Xfinity Internet Service started having sporadic outages in fall of 2023; I first considered switching to an competing cable Internet service provider before choosing to subscribe to both. In the 3 years since, I have experienced no Internet outage.  
