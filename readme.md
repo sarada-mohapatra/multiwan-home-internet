@@ -15,7 +15,8 @@ When using 2 ISPs, both must be unavailable at the same time for Internet connec
 
 $$
 A = 1 - (1 - 0.999)^2 = 99.9999\%
-$$ (six nines with expected annual downtime of 31.54 seconds)
+$$ 
+(six nines with expected annual downtime of 31.54 seconds)
 
 A third ISP - with associated monthly recurring exense - will provide nine nines uptime for Internet (expected annual downtime < 1 second). I chose onetime investment in an inexpensive APC power protectio (~$100) for network devices instead. 
 
