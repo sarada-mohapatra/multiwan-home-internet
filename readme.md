@@ -22,3 +22,10 @@ A third ISP - with associated monthly recurring exense - will provide nine nines
 ![2 ISP Home Network](resources/multiwan-network-diagram-with-deco.png)
 
 # Multi-WAN Router: TP-Link ER605 (Less than $60)
+
+TP-link ER605 multi-WAN router utilizes active ISPs simultaneously, splitting new internet sessions/conversations. In 2024, I had 300MB connection from Asound and 1GB connection from Xfinity. So router attempted to distribute new sessions to keep ratio 10:3; I now have 1GB download service from both, so the total traffic is comparable. 
+![WAN Status IPv4](resources/multiwan-2wan-ipv4-status.png)
+###Load Balancing
+![Load Balancing](resources/multiwan-load-balancer-settings.png)
+
+##Solution to possible problem if you connect to work using VPN/Remote Access
