@@ -13,11 +13,12 @@ When using 2 ISPs, both must be unavailable at the same time for Internet connec
 - Individual ISP unavailability: 0.001
 - Combined unavailability: $0.001 \times 0.001 = 0.000001$
 
-$$
-A = 1 - (1 - 0.999)^2 = 99.9999\%
-$$ 
-(six nines with expected annual downtime of 31.54 seconds)
+Availability = 1 - (1 - 0.999)^2 = 99.9999\% (six nines with expected annual downtime of 31.54 seconds)
 
-A third ISP - with associated monthly recurring exense - will provide nine nines uptime for Internet (expected annual downtime < 1 second). I chose onetime investment in an inexpensive APC power protectio (~$100) for network devices instead. 
+A third ISP - with associated monthly recurring exense - will provide nine nines uptime for Internet (expected annual downtime < 1 second). I chose onetime investment in an inexpensive APC power protectio (~$100) for network devices instead.
+
+## 2 ISP Home Network
+
+![2 ISP Home Network](resources/multiwan-network-diagram-with-deco.png)
 
 # Multi-WAN Router: TP-Link ER605 (Less than $60)
