@@ -3,7 +3,8 @@ title: "Multi-WAN Home Internet"
 owner: "Sarada Mohapatra"
 creation-date: 2026-11-30
 ---
-# Why use 2 Internet Service Providers
+# Inexpensive Highly Available Home Internet using 2 or more Internet Service Providers.
+## Why use more than 1 ISP? 
 
 After many years of reliable service, Xfinity Internet Service began having sporadic outages in fall 2023. I first considered switching to a competing cable Internet service provider called Astound, but chose to subscribe to both providers for greater reliability because many affordable multi-WAN routers were available.
 
