@@ -4,7 +4,7 @@ owner: "Sarada Mohapatra"
 creation-date: 2026-11-30
 ---
 # Inexpensive Highly Available Home Internet using 2 or more Internet Service Providers.
-## Why use more than 1 ISP? 
+## Why use more than one ISP? 
 
 After many years of reliable service, Xfinity Internet Service began having sporadic outages in fall 2023. I first considered switching to a competing cable Internet service provider called Astound, but chose to subscribe to both providers for greater reliability because many affordable multi-WAN routers were available.
 
@@ -17,7 +17,7 @@ When using 2 ISPs, both must be unavailable at the same time for Internet connec
 - Individual ISP unavailability: 0.001
 - Combined unavailability: $0.001 \times 0.001 = 0.000001$
 
-Availability = 1 - (1 - 0.999)^2 = 99.9999\% (six nines with expected annual downtime of 31.54 seconds)
+Availability = 1 - (1 - 0.999)^2 = 99.9999\% (six nines with expected annual downtime of 31.54 seconds assuming they do not share common components.) 
 
 A third ISP—with an associated monthly recurring expense—will provide nine nines of Internet uptime (expected annual downtime < 1 second), which is likely not cost-beneficial for most. I chose a one-time investment in an inexpensive APC power protector (~$100) and a cold ER605 spare as better value.
 
@@ -27,7 +27,7 @@ A third ISP—with an associated monthly recurring expense—will provide nine n
 
 ## Multi-WAN Router: TP-Link ER605 (Less than $60)
 
-The TP-Link ER605 multi-WAN router uses active ISPs simultaneously, splitting new Internet sessions/conversations. In 2024, I had a 300MB connection from Astound and a 1GB connection from Xfinity, so the router attempted to distribute new sessions at a 10:3 ratio. I now have 1GB download service from both, so the total traffic is comparable.
+The TP-Link ER605 multi-WAN router uses active ISPs simultaneously, splitting new Internet sessions/conversations. In 2024, I had a 300MBps connection from Astound and a 1GB connection from Xfinity, so the router attempted to distribute new sessions at a 10:3 ratio. I now have 1GBps download service from both, so the total traffic is comparable.
 ![WAN Status IPv4](resources/multiwan-2wan-ipv4-status.png)
 
 ### Load Balancer
@@ -42,7 +42,7 @@ If you experience issues with work applications (although you may not if your wo
 
 ## Observability (optional)
 
-After much frustration with free apps, the best monitoring setup for me has been Server Monitor Pro/Plus (~$4.99) running on a dedicated ad-supported Fire Tablet 10 purchased on a past Prime Day (Sorry, Amazon decided to exit discount Tablet market in October 2026, so you would have to research on your own!)
+After much frustration with free apps, the best monitoring setup for me has been Server Monitor Pro/Plus (~$4.99) running on a dedicated ad-supported Fire Tablet purchased on sale.
 
 Every ISP maintains or provides a DNS server for its customers. Server Monitor pings those servers every minute, 24/7, and if there is no response, can conclude that the service may be down. Note that we need to set up routes (see PBR #2 and #3; they are traditional routes by IP destination) to ensure the Xfinity pings always use the Xfinity service and the Astound pings always use the Astound service.
 
