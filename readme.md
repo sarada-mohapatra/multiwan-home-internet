@@ -40,7 +40,7 @@ If you experience issues with work applications (although you may not if your wo
 2. Create a Policy-Based Route to direct all traffic from that IP address through one specific WAN/ISP. See PBR #1 below. Policy-based routing is an impressive feature in a low-cost router; in the mid-2000s, it was available only on very high-end Cisco routers.
 ![Policy Based Routing](resources/multiwan-policy-based-routing-examples.png)
 
-## Observability (optional)
+## Monitoring and Observability 
 
 After much frustration with free apps, the best monitoring setup for me has been Server Monitor Pro/Plus (~$4.99) running on a dedicated ad-supported Fire Tablet purchased on sale.
 
