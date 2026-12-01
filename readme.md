@@ -15,9 +15,9 @@ While my actual experience has been great with no outages in 3 years; statistica
 When using 2 ISPs, both must be unavailable at the same time for Internet connectivity to be lost.
 
 - Individual ISP unavailability: 0.001
-- Combined unavailability: $0.001 \times 0.001 = 0.000001$
+- Combined unavailability: 0.001 \times 0.001 = 0.000001
 
-Availability = 1 - (1 - 0.999)^2 = 99.9999\% (six nines with expected annual downtime of 31.54 seconds assuming they do not share common components.) 
+Availability = 1 - (1 - 0.999)^2 = 99.9999\% (six nines with expected annual downtime of 31.54 seconds assuming ISPs do not share common components.) 
 
 A third ISP—with an associated monthly recurring expense—will provide nine nines of Internet uptime (expected annual downtime < 1 second), which is likely not cost-beneficial for most. I chose a one-time investment in an inexpensive APC power protector (~$100) and a cold ER605 spare as better value.
 
@@ -59,7 +59,7 @@ Every ISP maintains or provides a DNS server for its customers. Server Monitor p
 ### Pros
 
 - Flexibility to start or end Internet service. (I admit to canceling a service to get a “new customer” rate.)
-- Low-friction way to test new technology offerings like Starlink.
+- Low-friction to test new technology or limited time promotional offerings.
 
 ### Cons
 
