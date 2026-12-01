@@ -27,7 +27,7 @@ A third ISP—with an associated monthly recurring expense—will provide nine n
 
 ## Multi-WAN Router: TP-Link ER605 (Less than $60)
 
-The TP-Link ER605 multi-WAN router uses active ISPs simultaneously, splitting new Internet sessions/conversations. In 2024, I had a 300MBps connection from Astound and a 1GB connection from Xfinity, so the router attempted to distribute new sessions at a 10:3 ratio. I now have 1GBps download service from both, so the total traffic is comparable.
+The TP-Link ER605 multi-WAN router uses active ISPs simultaneously, splitting new Internet sessions/conversations. In 2024, I had a 300Mbps connection from Astound and a 1Gbps connection from Xfinity, so the router attempted to distribute new sessions at a 3:10 ratio. I now have 1Gbps download service from both, so the total traffic is comparable.
 ![WAN Status IPv4](resources/multiwan-2wan-ipv4-status.png)
 
 ### Load Balancer
