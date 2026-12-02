@@ -19,7 +19,7 @@ When using 2 ISPs, both must be unavailable at the same time for Internet connec
 
 Availability = 1 - (1 - 0.999)^2 = 99.9999\% (six nines with expected annual downtime of 31.54 seconds assuming ISPs do not share common components.) 
 
-A third ISP—with an associated monthly recurring expense—will provide nine nines of Internet uptime (expected annual downtime < 1 second), which is likely not cost-beneficial for most. I chose a one-time investment in an inexpensive APC power protector (~$100) and a cold ER605 spare as better value.
+A third ISP—with an associated monthly recurring expense—will provide nine nines of Internet uptime (expected annual downtime < 1 second), which is likely not cost-beneficial for most. I chose an one-time investment in an inexpensive APC power protector (~$100) and a cold ER605 spare as better value.
 
 ## Two ISP Home Network
 
