@@ -44,7 +44,7 @@ If you experience issues with work applications (although you may not if your wo
 
 After much frustration with free apps, the best monitoring setup for me has been Server Monitor Plus (~$4.99) running on a dedicated ad-supported Fire Tablet purchased on sale.
 
-Every ISP maintains or provides a DNS server for its customers. Server Monitor pings those servers every minute, 24/7, and if there is no response, can conclude that the service may be down. Note that we need to set up routes (see PBR #2 and #3; they are traditional routes by IP destination) to ensure the Xfinity pings always use the Xfinity service and the Astound pings always use the Astound service.
+Every ISP maintains a DNS server for its customers. Server Monitor pings those servers every minute, 24/7, and if there is no response, can alert that the service may be down. Note that we need to set up routes (see PBR #2 and #3; they are traditional routes by IP destination) to ensure the Xfinity pings always use the Xfinity service and the Astound pings always use the Astound service.
 
 ### Dashboard
 
