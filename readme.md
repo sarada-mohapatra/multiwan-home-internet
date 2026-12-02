@@ -10,7 +10,7 @@ After many years of reliable service, Xfinity Internet Service began having spor
 
 In the 3 years since, I have experienced no Internet outages. Although I was fortunate to reside in Naperville, Illinois, which is one of the few communities with 2 cable Internet Service Provider(ISP)s, I describe my experience and considerations for an inexpensive multi-WAN home Internet setup. Many more homes now have access to more than one ISP, with the introduction of Starlink, 5G wireless, and wider availability of commercial fiber Internet.
 
-While my actual experience has been great with no outages in 3 years; statistically, a service that may be down for an hour or two a few times a year, totaling 8 hours of outage per year, can be considered [99.9% or 3 nines available](https://en.wikipedia.org/wiki/High_availability).
+Statistically, a service that may be down for an hour or two a few times a year, totaling 8 hours of outage per year, can be considered [99.9% or 3 nines available](https://en.wikipedia.org/wiki/High_availability).
 
 When using 2 ISPs, both must be unavailable at the same time for Internet connectivity to be lost.
 
@@ -42,7 +42,7 @@ If you experience issues with work applications (although you may not if your wo
 
 ## Monitoring and Observability 
 
-After much frustration with free apps, the best monitoring setup for me has been Server Monitor Pro/Plus (~$4.99) running on a dedicated ad-supported Fire Tablet purchased on sale.
+After much frustration with free apps, the best monitoring setup for me has been Server Monitor Plus (~$4.99) running on a dedicated ad-supported Fire Tablet purchased on sale.
 
 Every ISP maintains or provides a DNS server for its customers. Server Monitor pings those servers every minute, 24/7, and if there is no response, can conclude that the service may be down. Note that we need to set up routes (see PBR #2 and #3; they are traditional routes by IP destination) to ensure the Xfinity pings always use the Xfinity service and the Astound pings always use the Astound service.
 
