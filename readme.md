@@ -17,7 +17,7 @@ When using 2 ISPs, both must be unavailable at the same time for Internet connec
 - Individual ISP unavailability: 0.001
 - Combined unavailability: 0.001 \times 0.001 = 0.000001
 
-Availability = 1 - (1 - 0.999)^2 = 99.9999\% (six nines with expected annual downtime of 31.54 seconds assuming ISPs do not share common components.) 
+Availability = 1 - (1 - 0.999)^2 = 99.9999% (six nines with expected annual downtime of 31.54 seconds assuming ISPs do not share common components.) 
 
 A third ISP—with an associated monthly recurring expense—will provide nine nines of Internet uptime (expected annual downtime < 1 second), which is likely not cost-beneficial for most. I chose an one-time investment in an inexpensive APC power protector (~$100) and a cold ER605 spare as better value.
 
@@ -35,7 +35,7 @@ The TP-Link ER605 multi-WAN router uses active ISPs simultaneously, splitting ne
 
 ## Solution to possible problem if you connect to work using VPN/Remote Access
 
-If you experience issues with work applications (although you may not if your workplace uses cloud applications and security solutions like Zscaler, and you enable “Application Optimized Routing” for the load balancer as shown above), the following steps will ensure that all your work-related sessions use only one ISP when both ISPs are available.
+If you experience issues with work applications (you may not, if your workplace uses cloud applications and cloud security solutions like Zscaler), the following steps will ensure that all your work-related sessions use only one ISP when both ISPs are available.
 1. Reserve an IP address for your work laptop or computer so it always has the same address.
 2. Create a Policy-Based Route to direct all traffic from that IP address through one specific WAN/ISP. See PBR #1 below. Policy-based routing is an impressive feature in a low-cost router; in the mid-2000s, it was available only on very high-end Cisco routers.
 ![Policy Based Routing](resources/multiwan-policy-based-routing-examples.png)
