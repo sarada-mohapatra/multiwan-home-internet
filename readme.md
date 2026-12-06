@@ -33,6 +33,9 @@ The TP-Link ER605 multi-WAN router uses active ISPs simultaneously, splitting ne
 ### Load Balancer
 ![Load Balancing](resources/multiwan-load-balancer-settings.png)
 
+### Failover
+ER605 does health checks to keep track of ISPs' connection status. It assigns new connections to active WAN, recovery depends on devices with connection on failed WAN to request new connection. Last time there was an ISP outage(a construction crew in the neighborhood cut a fiber for Astound ISP service afternoon of Oct 8,2026), it was not noticeable in our home - interactive devices (browsers, streaming TVs, phones) immediately opened new sessions, which the ER605 immediately routed over the healthy WAN. One of the Kidde Smoke and CO detectors did emit a connection failure alert - AI explained it as typical side effect of a low power battery device continuing to attempt to use a healthy wifi connection rather than attempt a new connection.  
+
 ## Solution to possible problem if you connect to work using VPN/Remote Access
 
 If you experience issues with work applications (you may not, if your workplace uses cloud applications and cloud security solutions like Zscaler), the following steps will ensure that all your work-related sessions use only one ISP when both ISPs are available.
