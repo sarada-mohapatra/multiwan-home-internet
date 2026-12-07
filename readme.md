@@ -70,7 +70,7 @@ Every ISP maintains a DNS server for its customers. Server Monitor pings those s
 
 ### Trade-off
 
-A new offering from ![Ezee Fiber](https://ezeefiber.com/) for illustrates the trade-off involved for a fixed budget (3Gbps offering costs per month is similar to Xfinity 1Gbps + Astound 1Gbps):
+A new offering from ![Ezee Fiber](https://ezeefiber.com/) illustrates the trade-off involved for a fixed budget (3Gbps offering cost per month is similar to costs of Xfinity 1Gbps + Astound 1Gbps):
 - A single ISP fast ervice with possible occasional outages.
 - Two ISPs with lower speed service combined to greatly minimize possibility of future outages.    
 
