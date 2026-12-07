@@ -31,7 +31,6 @@ The TP-Link ER605 multi-WAN router uses active ISPs simultaneously, splitting ne
 ![WAN Status IPv4](resources/multiwan-2wan-ipv4-status.png)
 
 ### Load Balancer
-
 Multi-WAN load balancing distributes traffic across multiple connections but does not combine their bandwidth for a single network session.
 ![Load Balancing](resources/multiwan-load-balancer-settings.png)
 
