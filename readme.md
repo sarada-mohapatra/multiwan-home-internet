@@ -34,7 +34,7 @@ The TP-Link ER605 multi-WAN router uses active ISPs simultaneously, splitting ne
 ![Load Balancing](resources/multiwan-load-balancer-settings.png)
 
 ### Failover
-ER605 does health checks to keep track of ISPs' connection status. It assigns new connections to active WAN, recovery depends on devices with connection on failed WAN to request new connection. Last time there was an ISP outage(a construction crew in the neighborhood cut a fiber for Astound ISP service afternoon of Oct 8,2026), it was not noticeable in our home - interactive devices (browsers, streaming TVs, phones) immediately opened new sessions, which the ER605 immediately routed over the healthy WAN. One of the Kidde Smoke and CO detectors did emit a connection failure alert - AI explained it as typical side effect of a low power battery device continuing to attempt to use a healthy wifi connection rather than attempt a new connection.  
+ER605 does health checks to keep track of ISPs' connection status. It assigns new connections to active WAN, recovery depends on devices with sessions on failed WAN to request new connection. Last time there was an ISP outage(a construction crew in the neighborhood cut a fiber for Astound ISP service afternoon of Oct 8,2026), it was not noticeable in our home - interactive devices (browsers, streaming TVs, phones) immediately opened new sessions, which the ER605 immediately routed over the healthy WAN. One of the Kidde Smoke detectors did emit a connection failure alert - AI explained it as typical side effect of a low power battery device continuing to attempt to use a healthy wifi connection for higher level communication error.  
 
 ## Solution to possible problem if you connect to work using VPN/Remote Access
 
@@ -62,10 +62,16 @@ Every ISP maintains a DNS server for its customers. Server Monitor pings those s
 ### Pros
 
 - Flexibility to start or end Internet service. (I admit to canceling a service to get a “new customer” rate.)
-- Low-friction to test new technology or limited time promotional offerings.
+- Low-friction to test new technology or limited time promotional offerings - use of 1 or 2 or 3 ISPs has no impact on home network.
 
 ### Cons
 
 - The New York Times' algorithms seem to ask for subscriber verification more often. I suspect the server sees Windows browser clients from two different IP addresses and concludes that the account is being shared.
+
+### Trade-off
+
+A new offering from ![Ezee Fiber](https://ezeefiber.com/) for 3GB Download for 3GB illustrates the trade-off involved for a fixed budget:
+- A single ISP with Fast Service possible outages in a year
+- Two ISPs with lower speed service (each, may be in total) combined to greatly minimize possibility of future outages.    
 
 
