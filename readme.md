@@ -15,11 +15,11 @@ Statistically, a service that may be down for an hour or two a few times a year,
 When using 2 ISPs, both must be unavailable at the same time for Internet connectivity to be lost.
 
 - Individual ISP unavailability: 0.001
-- Combined unavailability: 0.001 \times 0.001 = 0.000001
+- Combined unavailability: $0.001 \times 0.001 = 0.000001$
 
 Availability = 1 - (1 - 0.999)^2 = 99.9999% (six nines with expected annual downtime of 31.54 seconds assuming ISPs do not share common components.) 
 
-A third ISP—with an associated monthly recurring expense—will provide nine nines of Internet uptime (expected annual downtime < 1 second), which is likely not cost-beneficial for most. I chose an one-time investment in an inexpensive APC power protector (~$100) and a cold ER605 spare as better value.
+A third ISP—with an associated monthly recurring expense—will provide nine nines of Internet uptime (expected annual downtime < 1 second), which is likely not cost-beneficial for most. I chose a one-time investment in an inexpensive APC UPS (~$100) and a cold ER605 spare as better value.
 
 ## Two ISP Home Network
 
@@ -31,10 +31,12 @@ The TP-Link ER605 multi-WAN router uses active ISPs simultaneously, splitting ne
 ![WAN Status IPv4](resources/multiwan-2wan-ipv4-status.png)
 
 ### Load Balancer
+
+Multi-WAN load balancing distributes traffic across multiple connections but does not combine their bandwidth for a single network session.
 ![Load Balancing](resources/multiwan-load-balancer-settings.png)
 
 ### Failover
-ER605 does health checks to keep track of ISPs' connection status. It assigns new connections to active WAN, recovery depends on devices with sessions on failed WAN to request new connection. Last time there was an ISP outage(a construction crew in the neighborhood cut a fiber for Astound ISP service afternoon of Oct 8,2026), it was not noticeable in our home - interactive devices (browsers, streaming TVs, phones) immediately opened new sessions, which the ER605 immediately routed over the healthy WAN. One of the Kidde Smoke detectors did emit a connection failure alert - AI explained it as typical side effect of a low power battery device continuing to attempt to use a healthy wifi connection.  
+ER605 does health checks to keep track of ISPs' connection status. It assigns new connections to active WAN, recovery depends on devices with sessions on failed WAN to request new connection. Last time there was an ISP outage(a construction crew in the neighborhood cut a fiber for Astound ISP service afternoon of Oct 8,2026), it was not noticeable in our home - interactive devices (browsers, streaming TVs, phones) immediately opened new sessions, which the ER605 immediately routed over the healthy WAN. However, one of my connected Kidde smoke detectors reported a network connectivity failure during the ISP outage. This illustrates that some IoT devices may not recover as quickly as interactive devices following WAN failover.
 
 ## Solution to possible problem if you connect to work using VPN/Remote Access
 
@@ -62,7 +64,7 @@ Every ISP maintains a DNS server for its customers. Server Monitor pings those s
 ### Pros
 
 - Flexibility to start or end Internet service. (I admit to canceling a service to get a “new customer” rate.)
-- Low-friction to test new technology or limited time promotional offerings - use of 1 or 2 or 3 ISPs has no impact on home network.
+- Low-friction way to test new technology or limited time promotional offerings - use of 1 or 2 or 3 ISPs has no impact on home network.
 
 ### Cons
 
@@ -70,8 +72,8 @@ Every ISP maintains a DNS server for its customers. Server Monitor pings those s
 
 ### Trade-off
 
-A new offering from ![Ezee Fiber](https://ezeefiber.com/) illustrates the trade-off involved for a fixed budget (3Gbps offering cost per month is similar to costs of Xfinity 1Gbps + Astound 1Gbps):
-- A single ISP fast ervice with possible occasional outages.
+A new offering from [Ezee Fiber](https://ezeefiber.com/) illustrates the trade-off involved for a fixed budget (3Gbps offering cost per month is similar to costs of Xfinity 1Gbps + Astound 1Gbps):
+- A single ISP fast service with possible occasional outages.
 - Two ISPs with lower speed services combined to greatly minimize possibility of future outages.    
 
 
