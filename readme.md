@@ -17,7 +17,7 @@ When using 2 ISPs, both must be unavailable at the same time for Internet connec
 - Individual ISP unavailability: 0.001
 - Combined unavailability: 0.001 X 0.001 = 0.000001
 
-Availability = 1 - (1 - 0.999)^2 = 99.9999% (six nines with expected annual downtime of 31.54 seconds; assumes ISPs do not share common components, thus unliklely to fail as the same time.) 
+Availability = 1 - (1 - 0.999)^2 = 99.9999% (six nines with expected annual downtime of 31.54 seconds; assumes ISPs do not share common components, thus unliklely to fail at the same time.) 
 
 A third ISP—with an associated monthly recurring expense—will provide nine nines of Internet uptime (expected annual downtime < 1 second), which is likely not cost-beneficial for most. I chose a one-time investment in an inexpensive APC UPS (~$100) and a cold ER605 spare as better value.
 
