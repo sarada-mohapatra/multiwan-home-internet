@@ -15,9 +15,9 @@ Statistically, a service that may be down for an hour or two a few times a year,
 When using 2 ISPs, both must be unavailable at the same time for Internet connectivity to be lost.
 
 - Individual ISP unavailability: 0.001
-- Combined unavailability: $0.001 \times 0.001 = 0.000001$
+- Combined unavailability: 0.001 X 0.001 = 0.000001
 
-Availability = 1 - (1 - 0.999)^2 = 99.9999% (six nines with expected annual downtime of 31.54 seconds assuming ISPs do not share common components.) 
+Availability = 1 - (1 - 0.999)^2 = 99.9999% (six nines with expected annual downtime of 31.54 seconds; assumes ISPs do not share common components, thus unliklely to fail as the same time.) 
 
 A third ISP—with an associated monthly recurring expense—will provide nine nines of Internet uptime (expected annual downtime < 1 second), which is likely not cost-beneficial for most. I chose a one-time investment in an inexpensive APC UPS (~$100) and a cold ER605 spare as better value.
 
@@ -35,7 +35,7 @@ Multi-WAN load balancing distributes traffic across multiple connections but doe
 ![Load Balancing](resources/multiwan-load-balancer-settings.png)
 
 ### Failover
-ER605 does health checks to keep track of ISPs' connection status. It assigns new connections to active WAN, recovery depends on devices with sessions on failed WAN to request new connection. Last time there was an ISP outage(a construction crew in the neighborhood cut a fiber for Astound ISP service afternoon of Oct 8,2026), it was not noticeable in our home - interactive devices (browsers, streaming TVs, phones) immediately opened new sessions, which the ER605 immediately routed over the healthy WAN. However, one of my connected Kidde smoke detectors reported a network connectivity failure during the ISP outage. This illustrates that some IoT devices may not recover as quickly as interactive devices following WAN failover.
+ER605 does health checks to keep track of ISPs' connection status. When one ISP fails, it assigns new connections to active WAN; recovery depends on devices with sessions on failed WAN to request new connection. Last time there was an ISP outage(a construction crew in the neighborhood cut a fiber for Astound ISP service afternoon of Oct 8,2026), it was not noticeable in our home - interactive devices (browsers, streaming TVs, phones) immediately opened new sessions, which the ER605 immediately routed over the healthy WAN. However, one of my connected Kidde smoke detectors reported a network connectivity failure during the ISP outage. This illustrates that some IoT devices may not recover as quickly as interactive devices following WAN failover.
 
 ## Solution to possible problem if you connect to work using VPN/Remote Access
 
