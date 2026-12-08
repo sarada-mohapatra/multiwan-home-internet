@@ -41,7 +41,7 @@ ER605 does health checks to keep track of ISPs' connection status. When one ISP 
 
 If you experience issues with work applications (you may not, if your workplace uses cloud applications and cloud security solutions like Zscaler), the following steps will ensure that all your work-related sessions use only one ISP when both ISPs are available.
 1. Reserve an IP address for your work laptop or computer so it always has the same address.
-2. Create a Policy-Based Route to direct all traffic from that IP address through one specific WAN/ISP. See PBR #1 below. Policy-based routing is an impressive feature in a low-cost router; in the mid-2000s, it was available only on very high-end Cisco routers.
+2. Create a Policy-Based Route to direct all traffic from that IP address through one specific WAN/ISP. See PBR #1 below. Policy-based routing is an impressive feature in a low-cost router; in the mid-2000s, it was available only on very high-end Cisco routers. "Priority" mode ensures automatic failover if the chosen ISP fails.
 ![Policy Based Routing](resources/multiwan-policy-based-routing-examples.png)
 
 ## Monitoring and Observability 
