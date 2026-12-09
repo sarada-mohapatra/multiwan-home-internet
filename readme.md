@@ -8,7 +8,7 @@ creation-date: 2026-11-30
 
 After many years of reliable service, Xfinity Internet Service began having sporadic outages in fall 2023. I first considered switching to a competing cable Internet service provider called Astound, but chose to subscribe to both providers for greater reliability because many affordable multi-WAN routers were available.
 
-In the 3 years since, I have experienced no Internet outages. Although I was fortunate to reside in Naperville, Illinois, which is one of the few communities with 2 cable Internet Service Provider(ISP)s, I describe my experience and considerations for an inexpensive multi-WAN home Internet setup. Many more homes now have access to more than one ISP, with the introduction of Starlink, 5G wireless, and wider availability of commercial fiber Internet.
+In the 3 years since, I have experienced no Internet outages. Although I am fortunate to reside in Naperville, Illinois, which is one of the few communities with 2 cable Internet Service Provider(ISP)s, I describe my experience and considerations for an inexpensive multi-WAN home Internet setup - many more homes now have access to more than one ISP, with the introduction of Starlink, 5G wireless, and wider availability of commercial fiber Internet.
 
 Statistically, a service that may be down for an hour or two a few times a year, totaling 8 hours of outage per year, can be considered [99.9% or 3 nines available](https://en.wikipedia.org/wiki/High_availability).
 
